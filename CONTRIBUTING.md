@@ -6,6 +6,8 @@ Thank you for your interest in contributing to WSA Next! This document provides 
 
 By participating in this project, you agree to maintain a respectful and inclusive environment for everyone. Please read our [Code of Conduct](CODE_OF_CONDUCT.md) before contributing.
 
+For security-sensitive reports, follow [SECURITY.md](SECURITY.md) rather than opening a public issue.
+
 ## How Can I Contribute?
 
 ### Reporting Bugs
