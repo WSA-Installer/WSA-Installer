@@ -1,6 +1,6 @@
 # Repair Guide
 
-WSA Installer includes a built-in repair feature that can fix common WSA issues without requiring a complete reinstall.
+WSA Next includes a built-in repair feature that can fix common WSA issues without requiring a complete reinstall.
 
 ## When to Use Repair
 
@@ -18,14 +18,14 @@ Use the repair feature when:
 ### Method 1: From Windows Settings
 
 1. Open **Settings** → **Apps** → **Installed apps**
-2. Find **WSA Installer** in the list
+2. Find **WSA Next** in the list
 3. Click the three dots (**) → **Modify**
 4. Select **Repair / Reinstall**
 5. Follow the repair wizard
 
-### Method 2: From WSA Installer
+### Method 2: From WSA Next
 
-1. Open WSA Installer
+1. Open WSA Next
 2. Click **Advanced** in the sidebar
 3. Click **Repair WSA** button
 4. Follow the repair wizard
@@ -33,7 +33,7 @@ Use the repair feature when:
 ### Method 3: Command Line
 
 ```cmd
-WSA_Installer.exe --repair-wsa
+WSA_Next.exe --repair-wsa
 ```
 
 ## Repair Process
@@ -78,7 +78,7 @@ The backup includes:
 Your WSA backup is stored at:
 
 ```
-%LOCALAPPDATA%\WSA Installer\backup\
+%LOCALAPPDATA%\WSA Next\backup\
 ```
 
 ### Restore from Backup
