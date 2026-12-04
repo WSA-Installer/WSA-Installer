@@ -17,7 +17,7 @@
 
 Built with care by [AT Tech Zone](https://www.youtube.com/@AT_Tech_Zone) — MR CYBER
 
-[Download WSA Installer (228 MB)](https://github.com/WSA-Next/wsa-next/releases/latest) · [Download Bundle (1.21 GB)](https://github.com/WSA-Next/wsa-next/releases/latest)
+[Download WSA Next (228 MB)](https://github.com/WSA-Next/wsa-next/releases/latest) · [Download Bundle (1.21 GB)](https://github.com/WSA-Next/wsa-next/releases/latest)
 
 </div>
 
@@ -47,11 +47,11 @@ Built with care by [AT Tech Zone](https://www.youtube.com/@AT_Tech_Zone) — MR 
 
 ## Introduction
 
-**WSA Installer** is a professional-grade, open-source tool that automates the entire process of installing **Windows Subsystem for Android (WSA)** with or without **Google Play Store** on Windows 10 and Windows 11.
+**WSA Next** is a professional-grade, open-source tool that automates the entire process of installing **Windows Subsystem for Android (WSA)** with or without **Google Play Store** on Windows 10 and Windows 11.
 
-Installing WSA manually involves downloading large archives, extracting them with specific tools, configuring Windows features, patching settings files, and optionally integrating Google Apps — a process that can take hours and requires technical expertise. WSA Installer eliminates all of that complexity with a **one-click installation experience**.
+Installing WSA manually involves downloading large archives, extracting them with specific tools, configuring Windows features, patching settings files, and optionally integrating Google Apps — a process that can take hours and requires technical expertise. WSA Next eliminates all of that complexity with a **one-click installation experience**.
 
-### What WSA Installer Does
+### What WSA Next Does
 
 | Capability | Description |
 |:-----------|:------------|
@@ -158,24 +158,24 @@ Installing WSA manually involves downloading large archives, extracting them wit
 
 ### Step 1 — Download
 
-Download the WSA Installer setup file from the official release:
+Download the WSA Next setup file from the official release:
 
 | File | Size | Link |
 |:-----|:-----|:-----|
-| `WSA_Installer_Setup.exe` | 228 MB | [Download](https://github.com/WSA-Next/wsa-next/releases/latest) |
+| `WSA_Next_Setup.exe` | 228 MB | [Download](https://github.com/WSA-Next/wsa-next/releases/latest) |
 | `bundle.wsa` (optional) | 1.21 GB | [Download](https://github.com/WSA-Next/wsa-next/releases/latest) |
 
 > **Note:** The `bundle.wsa` file is optional. If not provided, the installer will download WSA packages directly from GitHub during installation.
 
 ### Step 2 — Run Installer
 
-1. Right-click `WSA_Installer_Setup.exe` and select **Run as administrator**
+1. Right-click `WSA_Next_Setup.exe` and select **Run as administrator**
 2. Accept the UAC (User Account Control) prompt
 3. The installer wizard will launch with the Welcome page
 
 **Silent Install (Advanced):**
 ```cmd
-WSA_Installer_Setup.exe /S
+WSA_Next_Setup.exe /S
 ```
 
 ### Step 3 — System Check
@@ -410,13 +410,13 @@ flowchart TD
 ### Silent Installation
 
 ```cmd
-WSA_Installer_Setup.exe /S
+WSA_Next_Setup.exe /S
 ```
 
 ### Repair from Windows Settings
 
 ```cmd
-WSA_Installer_Setup.exe /S /repair
+WSA_Next_Setup.exe /S /repair
 ```
 
 ---
@@ -480,7 +480,7 @@ The `widget_ui.pyd` Rust module provides:
 | Download fails | Check internet connection, try manually downloading bundle.wsa |
 | Play Store not working | Ensure ADB authorization completed, check Developer Mode is enabled |
 | WsaClient.exe crashes (Win10) | WSAPatch fix is applied automatically; manual patch available |
-| Service won't start | Run `WSA Installer.exe --install-service` as administrator |
+| Service won't start | Run `WSA Next.exe --install-service` as administrator |
 
 ### Logs
 
@@ -532,7 +532,7 @@ Step 4: Nuitka Module
     └── Renames app.py → wsa.py to hide source
 
 Step 5: PyInstaller Onedir
-    ├── Uses WSA_Installer_Download_onedir.spec
+    ├── Uses WSA_Next_Download_onedir.spec
     └── Restores app.py from wsa.py after build
 
 Step 6: WSARepair.exe
@@ -543,7 +543,7 @@ Step 7: Flet Client Patch
     └── Creates patched flet-windows.zip
 
 Step 8: NSIS Installer
-    └── Builds WSA_Installer_Setup.exe
+    └── Builds WSA_Next_Setup.exe
 ```
 
 ### Alternate Build
@@ -658,7 +658,7 @@ We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) f
 ```bash
 # 1. Fork the repository
 # 2. Clone your fork
-git clone https://github.com/YOUR_USERNAME/wsa-installer.git
+git clone https://github.com/YOUR_USERNAME/WSA-Next.git
 
 # 3. Create a feature branch
 git checkout -b feature/my-feature
@@ -709,7 +709,7 @@ This project is licensed under the **MIT License** — see [LICENSE](LICENSE) fo
 
 [![YouTube](https://img.shields.io/badge/YouTube-AT_Tech_Zone-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@AT_Tech_Zone)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-donate-yellow?style=for-the-badge&logo=buy-me-a-coffee)](https://buymeacoffee.com/mrcyberdev)
-[![GitHub](https://img.shields.io/badge/GitHub-Organization-1B72C0?style=for-the-badge&logo=github)](https://github.com/WSA-Installer)
+[![GitHub](https://img.shields.io/badge/GitHub-Organization-1B72C0?style=for-the-badge&logo=github)](https://github.com/WSA-Next)
 
 ---
 
