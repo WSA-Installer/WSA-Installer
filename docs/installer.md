@@ -1,6 +1,6 @@
 # WSA Next — Download Edition
 
-This document covers the complete WSA Installer application, including all features available in the Download Edition (v1.2).
+This document covers the complete WSA Next application, including all features available in the Download Edition (v1.2).
 
 ---
 
@@ -25,7 +25,7 @@ This document covers the complete WSA Installer application, including all featu
 
 ## Overview
 
-WSA Installer is a professional one-click tool for installing **Windows Subsystem for Android** with **Google Play Store** on Windows 10 and Windows 11.
+WSA Next is a professional one-click tool for installing **Windows Subsystem for Android** with **Google Play Store** on Windows 10 and Windows 11.
 
 ### What's Included
 
@@ -66,11 +66,11 @@ Double-click any `.apk`, `.xapk`, `.apks`, `.apkm`, or `.aab` file to install it
 
 ### 2. APK File Handler Registration
 
-WSA Installer registers itself as the Windows handler for APK files.
+WSA Next registers itself as the Windows handler for APK files.
 
 **Registration includes:**
 - Windows Registry file associations for 5 formats
-- Custom ProgIDs (`wsa-installer.apk`, etc.)
+- Custom ProgIDs (`WSA-Next.apk`, etc.)
 - `ApkIconShlExt.dll` — C++ shell extension for per-file APK icons in Explorer
 
 **Commands:**
@@ -178,7 +178,7 @@ The installer detects the Windows version and uses appropriate download sources:
 
 ### Mode 1: With Bundle (Offline)
 
-1. Download `WSA_Installer_Setup.exe` and `bundle.wsa`
+1. Download `WSA_Next_Setup.exe` and `bundle.wsa`
 2. Place both in the same folder
 3. Run installer as administrator
 4. Installer detects bundle automatically
@@ -186,7 +186,7 @@ The installer detects the Windows version and uses appropriate download sources:
 
 ### Mode 2: Without Bundle (Online)
 
-1. Download `WSA_Installer_Setup.exe` only
+1. Download `WSA_Next_Setup.exe` only
 2. Run installer as administrator
 3. Installer downloads WSA packages from GitHub
 4. Supports resume on interrupted downloads
@@ -194,10 +194,10 @@ The installer detects the Windows version and uses appropriate download sources:
 ### Mode 3: Silent Installation
 
 ```cmd
-WSA_Installer_Setup.exe /S
+WSA_Next_Setup.exe /S
 ```
 
-- Installs to `C:\Program Files\WSA Installer`
+- Installs to `C:\Program Files\WSA Next`
 - Registers Windows service
 - Creates shortcuts
 - No UI shown
@@ -325,17 +325,17 @@ The installer automatically detects the appropriate action:
 
 ### Registration
 
-When WSA Installer starts normally, it automatically registers APK file associations:
+When WSA Next starts normally, it automatically registers APK file associations:
 
 ```
 HKLM\Software\Classes\
-├── .apk → wsa-installer.apk
-├── .xapk → wsa-installer.xapk
-├── .apks → wsa-installer.apks
-├── .apkm → wsa-installer.apkm
-├── .aab → wsa-installer.aab
+├── .apk → WSA-Next.apk
+├── .xapk → WSA-Next.xapk
+├── .apks → WSA-Next.apks
+├── .apkm → WSA-Next.apkm
+├── .aab → WSA-Next.aab
 │
-├── wsa-installer.apk
+├── WSA-Next.apk
 │   ├── (Default) = "WSA Android Package"
 │   └── shell\open\command = 'app.py' --wsa-pacman "%1"
 │
@@ -553,7 +553,7 @@ Step 4: Nuitka Module
     └── Renames app.py → wsa.py to hide source
 
 Step 5: PyInstaller Onedir
-    ├── Uses WSA_Installer_Download_onedir.spec
+    ├── Uses WSA_Next_Download_onedir.spec
     └── Restores app.py from wsa.py
 
 Step 6: WSARepair.exe
@@ -564,7 +564,7 @@ Step 7: Flet Client Patch
     └── Creates patched flet-windows.zip
 
 Step 8: NSIS Installer
-    └── Builds WSA_Installer_Setup.exe
+    └── Builds WSA_Next_Setup.exe
 ```
 
 ### Build Requirements
