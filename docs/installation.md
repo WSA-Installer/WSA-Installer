@@ -26,7 +26,7 @@ The following Windows features must be enabled. WSA Installer can enable them au
 
 ### Option A: Installer Only
 
-Download `WSA_Installer_Setup.exe` (~228 MB) from the [latest release](https://github.com/WSA-Installer/wsa-installer/releases/latest).
+Download `WSA_Installer_Setup.exe` (~228 MB) from the [latest release](https://github.com/WSA-Next/wsa-next/releases/latest).
 
 The installer will download WSA packages directly from GitHub during installation.
 
