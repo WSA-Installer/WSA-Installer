@@ -1,19 +1,19 @@
 # Uninstall Guide
 
-WSA Installer provides a complete uninstallation process that removes WSA, the background service, shortcuts, and registry entries.
+WSA Next provides a complete uninstallation process that removes WSA, the background service, shortcuts, and registry entries.
 
 ## How to Uninstall
 
 ### Method 1: From Windows Settings
 
 1. Open **Settings** → **Apps** → **Installed apps**
-2. Find **WSA Installer** in the list
+2. Find **WSA Next** in the list
 3. Click the three dots (**) → **Uninstall**
 4. Follow the uninstall wizard
 
-### Method 2: From WSA Installer
+### Method 2: From WSA Next
 
-1. Open WSA Installer
+1. Open WSA Next
 2. Click **Advanced** in the sidebar
 3. Click **Uninstall WSA** button
 4. Follow the uninstall wizard
@@ -21,13 +21,13 @@ WSA Installer provides a complete uninstallation process that removes WSA, the b
 ### Method 3: Command Line
 
 ```cmd
-WSAInstaller.exe --uninstall
+WSANext.exe --uninstall
 ```
 
 ### Method 4: From Start Menu
 
 1. Open the Start Menu
-2. Find **WSA Installer** folder
+2. Find **WSA Next** folder
 3. Click **Uninstall**
 
 ## Uninstall Process
@@ -84,7 +84,7 @@ Final cleanup of:
 | Desktop shortcuts | Yes |
 | Start Menu shortcuts | Yes |
 | Registry entries | Yes |
-| WSA Installer | Yes |
+| WSA Next | Yes |
 | Downloaded bundles | No (preserved for reinstall) |
 
 ## Preserved Data
