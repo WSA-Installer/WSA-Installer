@@ -11,7 +11,7 @@
 ![Python](https://img.shields.io/badge/Python-3.14-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-Native-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Windows_10%2F11-0078D4?style=for-the-badge&logo=windows&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
+![License](https://img.shields.io/badge/License-Source--Available-blue?style=for-the-badge)
 
 **A complete solution for installing Windows Subsystem for Android with Google Play Store on Windows 10/11.**
 
@@ -699,7 +699,7 @@ git push origin feature/my-feature
 
 ## License
 
-This project is licensed under the **MIT License** — see [LICENSE](LICENSE) for details.
+This project is distributed under the **Source-Available / Community-Extension License**. It is not an OSI-approved open-source license; see [LICENSE.md](LICENSE.md) for the permissions and restrictions.
 
 ---
 
