@@ -2,9 +2,7 @@
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability within WSA Next, please send an email to the project maintainers. All security vulnerabilities will be promptly addressed.
-
-**Please do NOT report security vulnerabilities through public GitHub issues.**
+Do not disclose vulnerabilities in public issues, pull requests, or discussions. Use GitHub's **Report a vulnerability** option in the repository Security tab, if enabled. If unavailable, contact the maintainers privately through GitHub and request a secure reporting channel. Remove credentials, personal data, and sensitive logs from reports.
 
 ### What to Include
 
