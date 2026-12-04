@@ -1,6 +1,6 @@
 # Embedded Tools
 
-Source code for all native modules and tools embedded in WSA Installer.
+Source code for all native modules and tools embedded in WSA Next.
 
 ## Tools
 
@@ -85,7 +85,7 @@ cargo build --release
 
 ## Integration
 
-These tools are compiled and placed in the `assets/` folder of the WSA Installer distribution:
+These tools are compiled and placed in the `assets/` folder of the WSA Next distribution:
 
 ```
 assets/
