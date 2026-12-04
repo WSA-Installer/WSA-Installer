@@ -10,7 +10,7 @@ By participating in this project, you agree to maintain a respectful and inclusi
 
 ### Reporting Bugs
 
-Before creating a bug report, please check [existing issues](https://github.com/WSA-Installer/wsa-installer/issues) to avoid duplicates.
+Before creating a bug report, please check [existing issues](https://github.com/WSA-Next/wsa-next/issues) to avoid duplicates.
 
 When creating a bug report, include:
 
@@ -54,7 +54,7 @@ Feature suggestions are welcome! Please provide:
 
 ```bash
 # Clone the repository
-git clone https://github.com/WSA-Installer/wsa-installer.git
+git clone https://github.com/WSA-Next/wsa-next.git
 cd wsa-installer
 
 # Run the development launcher
@@ -203,7 +203,7 @@ By contributing, you agree that your contributions will be licensed under the [M
 
 If you have questions about contributing, feel free to:
 
-- Open a [Discussion](https://github.com/WSA-Installer/wsa-installer/discussions)
+- Open a [Discussion](https://github.com/WSA-Next/wsa-next/discussions)
 - Contact via [YouTube](https://www.youtube.com/@AT_Tech_Zone)
 
 Thank you for contributing to WSA Installer!
