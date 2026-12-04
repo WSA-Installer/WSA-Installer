@@ -65,7 +65,7 @@ WSA Installer implements multiple security layers:
 
 ## Security Updates
 
-Security updates will be released as patches to the current version. Users are encouraged to enable automatic updates or check the [Releases](https://github.com/WSA-Installer/wsa-installer/releases) page regularly.
+Security updates will be released as patches to the current version. Users are encouraged to enable automatic updates or check the [Releases](https://github.com/WSA-Next/wsa-next/releases) page regularly.
 
 ## Scope
 
