@@ -1,6 +1,6 @@
 ---
 name: Pull Request
-about: Submit changes to WSA Installer
+about: Submit changes to WSA Next
 title: ''
 labels: ''
 assignees: ''
