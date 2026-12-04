@@ -60,7 +60,7 @@ representative at an online or offline event.
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
 reported to the community leaders responsible for enforcement at the
-[GitHub Issues](https://github.com/WSA-Installer/wsa-installer/issues).
+[GitHub Issues](https://github.com/WSA-Next/wsa-next/issues).
 
 All complaints will be reviewed and investigated promptly and fairly.
 
