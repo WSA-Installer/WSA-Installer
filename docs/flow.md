@@ -102,7 +102,7 @@ System Check
 
 ```
 Bundle Check
-├── Row 0: Check WSA installer path (out_asset/)
+├── Row 0: Check WSA Next path (out_asset/)
 │   └── Search for: bundle.wsa, bundle.7z, bundle.zip
 ├── Row 4: Check ~/Downloads folder
 │   └── Same candidate names
@@ -254,7 +254,7 @@ Double-Click APK File
 │   │
 │   ├── Step 0: Check WSA Installed
 │   │   ├── _ensure_wsa_installed() → search registry, paths
-│   │   └── If not found → show "Open WSA Installer" button
+│   │   └── If not found → show "Open WSA Next" button
 │   │
 │   ├── Step 1: Check WSA Status
 │   │   └── _check_port() → socket connect to port 58526
@@ -279,7 +279,7 @@ Double-Click APK File
 │   └── Step 5: Create Desktop Shortcut
 │       ├── Find WsaClient.exe path
 │       ├── Create .lnk shortcut with: /launch wsa://<package>
-│       └── Watermark icon with WSA Installer branding
+│       └── Watermark icon with WSA Next branding
 │
 └── Show success dialog with Open/Done buttons
 ```
@@ -435,11 +435,11 @@ When the app starts normally (no CLI args), it auto-registers APK file associati
 ```
 APK Handler Registration
 ├── Register ProgIDs in HKLM\Software\Classes:
-│   ├── wsa-installer.apk   → .apk
-│   ├── wsa-installer.xapk  → .xapk
-│   ├── wsa-installer.apks  → .apks
-│   ├── wsa-installer.apkm  → .apkm
-│   └── wsa-installer.aab   → .aab
+│   ├── WSA-Next.apk   → .apk
+│   ├── WSA-Next.xapk  → .xapk
+│   ├── WSA-Next.apks  → .apks
+│   ├── WSA-Next.apkm  → .apkm
+│   └── WSA-Next.aab   → .aab
 ├── Set open command:
 │   └── "app.py" --wsa-pacman "%1"
 ├── Register ApkIconShlExt.dll (regsvr32)
