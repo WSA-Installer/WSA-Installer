@@ -1,10 +1,10 @@
 # ADB Reference
 
-ADB (Android Debug Bridge) is used by WSA Installer to communicate with WSA for Play Store installation and management.
+ADB (Android Debug Bridge) is used by WSA Next to communicate with WSA for Play Store installation and management.
 
-## ADB in WSA Installer
+## ADB in WSA Next
 
-WSA Installer automates ADB operations for:
+WSA Next automates ADB operations for:
 
 - Connecting to WSA
 - Authorizing USB debugging
@@ -26,7 +26,7 @@ adb connect 127.0.0.1:58526
 
 ### Connection Process
 
-WSA Installer automatically:
+WSA Next automatically:
 
 1. Checks if WSA is running
 2. Probes port 58526
@@ -39,7 +39,7 @@ When connecting to WSA for the first time, you'll see an "Allow USB debugging" p
 
 ### Automatic Authorization
 
-WSA Installer automates this process using `pywinauto`:
+WSA Next automates this process using `pywinauto`:
 
 1. Detects the "Allow USB debugging" window
 2. Clicks "Always allow from this computer"
@@ -142,7 +142,7 @@ If WSA uses a different port:
 
 If you have multiple ADB installations:
 
-1. Use the full path to the WSA Installer's ADB:
+1. Use the full path to the WSA Next's ADB:
    ```
    assets\adb.exe connect 127.0.0.1:58526
    ```
