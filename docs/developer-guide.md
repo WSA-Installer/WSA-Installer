@@ -14,7 +14,7 @@ This guide is for developers who want to contribute to WSA Installer or understa
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/WSA-Installer/wsa-installer.git
+git clone https://github.com/WSA-Next/wsa-next.git
 cd wsa-installer
 ```
 

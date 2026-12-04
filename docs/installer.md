@@ -1,4 +1,4 @@
-# WSA Installer — Download Edition
+# WSA Next — Download Edition
 
 This document covers the complete WSA Installer application, including all features available in the Download Edition (v1.2).
 
