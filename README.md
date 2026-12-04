@@ -1,8 +1,8 @@
 <div align="center">
 
-<img alt="WSA Installer" src="assets/icon.png" width="120">
+<img alt="WSA Next" src="assets/icon.png" width="120">
 
-# WSA Installer
+# WSA Next
 
 ### The Modern Windows Subsystem for Android Installation & Management Toolkit
 
@@ -17,7 +17,7 @@
 
 Built with care by [AT Tech Zone](https://www.youtube.com/@AT_Tech_Zone) — MR CYBER
 
-[Download WSA Installer (228 MB)](https://github.com/WSA-Installer/wsa-installer/releases/latest) · [Download Bundle (1.21 GB)](https://github.com/WSA-Installer/wsa-installer/releases/latest)
+[Download WSA Installer (228 MB)](https://github.com/WSA-Next/wsa-next/releases/latest) · [Download Bundle (1.21 GB)](https://github.com/WSA-Next/wsa-next/releases/latest)
 
 </div>
 
@@ -162,8 +162,8 @@ Download the WSA Installer setup file from the official release:
 
 | File | Size | Link |
 |:-----|:-----|:-----|
-| `WSA_Installer_Setup.exe` | 228 MB | [Download](https://github.com/WSA-Installer/wsa-installer/releases/latest) |
-| `bundle.wsa` (optional) | 1.21 GB | [Download](https://github.com/WSA-Installer/wsa-installer/releases/latest) |
+| `WSA_Installer_Setup.exe` | 228 MB | [Download](https://github.com/WSA-Next/wsa-next/releases/latest) |
+| `bundle.wsa` (optional) | 1.21 GB | [Download](https://github.com/WSA-Next/wsa-next/releases/latest) |
 
 > **Note:** The `bundle.wsa` file is optional. If not provided, the installer will download WSA packages directly from GitHub during installation.
 
@@ -436,7 +436,7 @@ The `WSA WebDev` project is a complete **Android WebDAV Server** that runs insid
 | Auto-Start | Boot receiver for automatic startup |
 | Health Monitoring | 30-second interval health checks |
 
-> See the [wsa-webdav](https://github.com/WSA-Installer/wsa-webdav) repository for full documentation.
+> See the [wsa-webdav](https://github.com/WSA-Next/wsa-webdav) repository for full documentation.
 
 ---
 
