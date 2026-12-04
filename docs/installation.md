@@ -1,6 +1,6 @@
 # Installation Guide
 
-This guide walks you through installing WSA Installer on your Windows 10 or Windows 11 system.
+This guide walks you through installing WSA Next on your Windows 10 or Windows 11 system.
 
 ## Prerequisites
 
@@ -15,7 +15,7 @@ This guide walks you through installing WSA Installer on your Windows 10 or Wind
 
 ### Windows Features Required
 
-The following Windows features must be enabled. WSA Installer can enable them automatically:
+The following Windows features must be enabled. WSA Next can enable them automatically:
 
 - **Hyper-V** — Microsoft's hardware virtualization
 - **VirtualMachinePlatform** — Required for WSA
@@ -26,14 +26,14 @@ The following Windows features must be enabled. WSA Installer can enable them au
 
 ### Option A: Installer Only
 
-Download `WSA_Installer_Setup.exe` (~228 MB) from the [latest release](https://github.com/WSA-Next/wsa-next/releases/latest).
+Download `WSA_Next_Setup.exe` (~228 MB) from the [latest release](https://github.com/WSA-Next/wsa-next/releases/latest).
 
 The installer will download WSA packages directly from GitHub during installation.
 
 ### Option B: Installer + Bundle
 
 Download both:
-1. `WSA_Installer_Setup.exe` (~228 MB)
+1. `WSA_Next_Setup.exe` (~228 MB)
 2. `bundle.wsa` (~1.21 GB)
 
 Place both files in the same folder. The installer will detect the bundle automatically.
@@ -42,7 +42,7 @@ Place both files in the same folder. The installer will detect the bundle automa
 
 ### Step 1: Run the Installer
 
-1. Right-click `WSA_Installer_Setup.exe`
+1. Right-click `WSA_Next_Setup.exe`
 2. Select **Run as administrator**
 3. Accept the UAC (User Account Control) prompt
 
@@ -103,11 +103,11 @@ Once installation is complete:
 For automated deployment:
 
 ```cmd
-WSA_Installer_Setup.exe /S
+WSA_Next_Setup.exe /S
 ```
 
 The silent installer:
-- Installs to `C:\Program Files\WSA Installer`
+- Installs to `C:\Program Files\WSA Next`
 - Registers the Windows service
 - Creates desktop and Start Menu shortcuts
 - Does NOT show any UI

@@ -2,7 +2,7 @@
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability within WSA Installer, please send an email to the project maintainers. All security vulnerabilities will be promptly addressed.
+If you discover a security vulnerability within WSA Next, please send an email to the project maintainers. All security vulnerabilities will be promptly addressed.
 
 **Please do NOT report security vulnerabilities through public GitHub issues.**
 
@@ -23,7 +23,7 @@ When reporting a vulnerability, please include:
 
 ## Security Architecture
 
-WSA Installer implements multiple security layers:
+WSA Next implements multiple security layers:
 
 ### Layer 1: Rust Security Gateway (`widget_ui.pyd`)
 
@@ -71,8 +71,8 @@ Security updates will be released as patches to the current version. Users are e
 
 This security policy applies to:
 
-- The WSA Installer application (`WSA Installer.exe`)
-- The NSIS installer (`WSA_Installer_Setup.exe`)
+- The WSA Next application (`WSA Next.exe`)
+- The NSIS installer (`WSA_Next_Setup.exe`)
 - The background service (`WSABackgroundService`)
 - The native modules (`widget_ui.pyd`, `playstore_patcher_mem.pyd`)
 

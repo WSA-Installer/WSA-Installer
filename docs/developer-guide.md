@@ -1,6 +1,6 @@
 # Developer Guide
 
-This guide is for developers who want to contribute to WSA Installer or understand its internals.
+This guide is for developers who want to contribute to WSA Next or understand its internals.
 
 ## Prerequisites
 
@@ -15,7 +15,7 @@ This guide is for developers who want to contribute to WSA Installer or understa
 
 ```bash
 git clone https://github.com/WSA-Next/wsa-next.git
-cd wsa-installer
+cd WSA-Next
 ```
 
 ### Set Up Development Environment
@@ -49,7 +49,7 @@ python run.py
 ## Project Structure
 
 ```
-wsa-installer/
+WSA-Next/
 ├── app.py                    # Main application (~12.6K lines)
 ├── run.py                    # Entry point: import app; app.start()
 ├── WSARepair.py              # Windows Settings proxy
@@ -138,7 +138,7 @@ docs(scope): description
 build.bat
 ```
 
-Produces `dist/WSA_Installer_Setup.exe`.
+Produces `dist/WSA_Next_Setup.exe`.
 
 ### Build Requirements
 
@@ -153,7 +153,7 @@ Produces `dist/WSA_Installer_Setup.exe`.
 2. Install dependencies
 3. Update version numbers
 4. Nuitka: Compile `app.py` → `app.pyd`
-5. PyInstaller: Bundle to `dist/WSA Installer/`
+5. PyInstaller: Bundle to `dist/WSA Next/`
 6. Patch Flet client
 7. NSIS: Build installer
 

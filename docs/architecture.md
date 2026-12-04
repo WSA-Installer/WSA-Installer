@@ -1,14 +1,14 @@
 # Architecture Guide
 
-This document describes the technical architecture of WSA Installer.
+This document describes the technical architecture of WSA Next.
 
 ## System Overview
 
-WSA Installer is a Python-based application with Rust native modules, designed to automate WSA installation and management on Windows.
+WSA Next is a Python-based application with Rust native modules, designed to automate WSA installation and management on Windows.
 
 ```
 ┌──────────────────────────────────────────────────────────────────┐
-│                   WSA Installer v1.2.0 (Download Edition)        │
+│                   WSA Next v1.2.0 (Download Edition)        │
 ├──────────────────────────────────────────────────────────────────┤
 │                                                                  │
 │  ┌─────────────┐    ┌──────────────────┐    ┌────────────┐      │
@@ -206,7 +206,7 @@ Step 4: Nuitka Module
     └── Renames app.py → wsa.py to hide source
 
 Step 5: PyInstaller Onedir
-    ├── Uses WSA_Installer_Download_onedir.spec
+    ├── Uses WSA_Next_Download_onedir.spec
     └── Restores app.py from wsa.py
 
 Step 6: WSARepair.exe
@@ -217,7 +217,7 @@ Step 7: Flet Client Patch
     └── Creates patched flet-windows.zip
 
 Step 8: NSIS Installer
-    └── Builds WSA_Installer_Setup.exe
+    └── Builds WSA_Next_Setup.exe
 ```
 
 ## Data Flow
@@ -269,7 +269,7 @@ sequenceDiagram
 ## File Structure
 
 ```
-wsa-installer/
+WSA-Next/
 ├── app.py                    # Main application (~12.6K lines)
 ├── run.py                    # Entry point
 ├── WSARepair.py              # Windows Settings proxy
@@ -316,7 +316,7 @@ wsa-installer/
 ├── build/                    # Build scripts
 │   ├── build.bat             # Primary build
 │   ├── build2.bat            # Alternate build
-│   └── WSA_Installer_Setup.nsi  # NSIS script
+│   └── WSA_Next_Setup.nsi  # NSIS script
 │
 ├── docs/                     # Documentation
 │   ├── flow.md               # Complete user flow guide

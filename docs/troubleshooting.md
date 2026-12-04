@@ -1,6 +1,6 @@
 # Troubleshooting Guide
 
-This guide covers common issues and their solutions when using WSA Installer.
+This guide covers common issues and their solutions when using WSA Next.
 
 ## Table of Contents
 
@@ -194,7 +194,7 @@ This guide covers common issues and their solutions when using WSA Installer.
 
 1. Run as administrator:
    ```cmd
-   WSA Installer.exe --install-service
+   WSA Next.exe --install-service
    ```
 
 2. Check service status:
@@ -212,8 +212,8 @@ This guide covers common issues and their solutions when using WSA Installer.
 2. Ensure WSA is installed correctly
 3. Reinstall the service:
    ```cmd
-   WSA Installer.exe --uninstall-service
-   WSA Installer.exe --install-service
+   WSA Next.exe --uninstall-service
+   WSA Next.exe --install-service
    ```
 
 ### "Service not monitoring WSA"
@@ -292,7 +292,7 @@ This guide covers common issues and their solutions when using WSA Installer.
 **Solutions:**
 
 1. Run as administrator
-2. Close all WSA Installer instances
+2. Close all WSA Next instances
 3. Stop the background service temporarily
 4. Try the manual update method
 

@@ -1,6 +1,6 @@
-# Contributing to WSA Installer
+# Contributing to WSA Next
 
-Thank you for your interest in contributing to WSA Installer! This document provides guidelines and information for contributors.
+Thank you for your interest in contributing to WSA Next! This document provides guidelines and information for contributors.
 
 ## Code of Conduct
 
@@ -15,7 +15,7 @@ Before creating a bug report, please check [existing issues](https://github.com/
 When creating a bug report, include:
 
 - **Clear title** — Describe the issue concisely
-- **WSA Installer version** — Found in the About section
+- **WSA Next version** — Found in the About section
 - **Windows version** — e.g., Windows 11 23H2
 - **Steps to reproduce** — Detailed steps to trigger the bug
 - **Expected behavior** — What you expected to happen
@@ -55,7 +55,7 @@ Feature suggestions are welcome! Please provide:
 ```bash
 # Clone the repository
 git clone https://github.com/WSA-Next/wsa-next.git
-cd wsa-installer
+cd WSA-Next
 
 # Run the development launcher
 run.bat
@@ -69,7 +69,7 @@ The `run.bat` script will:
 ### Project Structure
 
 ```
-wsa-installer/
+WSA-Next/
 ├── src/
 │   ├── app.py                    # Main application (~11K lines)
 │   ├── run.py                    # Entry point
@@ -179,7 +179,7 @@ run.bat
 build.bat
 ```
 
-This will produce `dist/WSA_Installer_Setup.exe`.
+This will produce `dist/WSA_Next_Setup.exe`.
 
 ### Build Requirements
 
@@ -206,4 +206,4 @@ If you have questions about contributing, feel free to:
 - Open a [Discussion](https://github.com/WSA-Next/wsa-next/discussions)
 - Contact via [YouTube](https://www.youtube.com/@AT_Tech_Zone)
 
-Thank you for contributing to WSA Installer!
+Thank you for contributing to WSA Next!

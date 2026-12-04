@@ -1,6 +1,6 @@
 # Roadmap
 
-This document outlines the planned features and improvements for WSA Installer.
+This document outlines the planned features and improvements for WSA Next.
 
 ## Current Release: v1.2.x
 
@@ -98,4 +98,4 @@ We welcome contributions to help实现 these features! See our [Contributing Gui
 
 ## Feedback
 
-Have ideas for the roadmap? Open a [Discussion](https://github.com/WSA-Installer/wsa-installer/discussions) or vote on existing [Feature Requests](https://github.com/WSA-Installer/wsa-installer/issues?q=label%3Aenhancement).
+Have ideas for the roadmap? Open a [Discussion](https://github.com/WSA-Next/WSA-Next/discussions) or vote on existing [Feature Requests](https://github.com/WSA-Next/WSA-Next/issues?q=label%3Aenhancement).

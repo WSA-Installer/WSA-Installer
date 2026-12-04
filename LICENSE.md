@@ -1,20 +1,20 @@
-# WSA Installer License
+# WSA Next License
 
 **Source-Available / Community-Extension License**
 
-Copyright (c) 2026 WSA-Installer / AT Tech Zone
+Copyright (c) 2026 WSA-Next / AT Tech Zone
 
 > **License status:** This is a custom source-available / community-extension license. It is not represented as an OSI-approved open-source license.
 
 ## 1. Project Model
 
-WSA Installer uses a layered distribution model consisting of a community/free layer, a configurable trial layer, and optional paid Pro functionality. The project may also provide advertisements, paid services, and other lawful commercial offerings.
+WSA Next uses a layered distribution model consisting of a community/free layer, a configurable trial layer, and optional paid Pro functionality. The project may also provide advertisements, paid services, and other lawful commercial offerings.
 
 The Pro layer exists to provide a sustainable way to maintain the project, including development, infrastructure, security maintenance, compatibility testing, support, release engineering, and continued feature development.
 
 ## 2. Permissions
 
-Subject to the restrictions below, you may use WSA Installer for personal, educational, testing, and development purposes; inspect and study the source code; build the project from source; run modified builds for development and testing; add new features, integrations, utilities, and workflows; submit bug fixes and improvements; and create compatible tools using documented interfaces.
+Subject to the restrictions below, you may use WSA Next for personal, educational, testing, and development purposes; inspect and study the source code; build the project from source; run modified builds for development and testing; add new features, integrations, utilities, and workflows; submit bug fixes and improvements; and create compatible tools using documented interfaces.
 
 ## 3. Community Extension Model
 
@@ -26,7 +26,7 @@ Official branding and identity, security and integrity mechanisms, authenticatio
 
 ## 5. Branding and Modified Builds
 
-The WSA Installer name, official logos, icons, artwork, and other branding identify the official project. A modified or independently distributed build must not be presented as the official release. Permitted modified builds must clearly identify themselves as modified/unofficial and must not imply endorsement or official support. Changing branding does not grant permission to remove or disable protected security, licensing, integrity, or entitlement systems.
+The WSA Next name, official logos, icons, artwork, and other branding identify the official project. A modified or independently distributed build must not be presented as the official release. Permitted modified builds must clearly identify themselves as modified/unofficial and must not imply endorsement or official support. Changing branding does not grant permission to remove or disable protected security, licensing, integrity, or entitlement systems.
 
 ## 6. Security and Integrity
 
@@ -56,11 +56,11 @@ Contributors retain ownership of their original contributions unless a separate 
 
 ## 12. Third-Party Components
 
-WSA Installer may include or interact with third-party software. Third-party components remain subject to their respective licenses. Nothing in this license overrides a third-party license. Applicable third-party license notices and attribution requirements must be preserved.
+WSA Next may include or interact with third-party software. Third-party components remain subject to their respective licenses. Nothing in this license overrides a third-party license. Applicable third-party license notices and attribution requirements must be preserved.
 
 ## 13. Attribution and Trademarks
 
-Required copyright, license, and attribution notices must be retained when redistribution is permitted. This license does not grant trademark rights or permission to represent a modified product as the official WSA Installer project.
+Required copyright, license, and attribution notices must be retained when redistribution is permitted. This license does not grant trademark rights or permission to represent a modified product as the official WSA Next project.
 
 ## 14. Future Licensing
 
@@ -68,7 +68,7 @@ The project may introduce new editions, separate component licenses, additional 
 
 ## 15. No Warranty
 
-WSA Installer is provided on an **"AS IS"** basis, without warranties of any kind, to the maximum extent permitted by applicable law. The maintainers are not responsible for damage, data loss, system failure, service interruption, or other consequences resulting from use of the software.
+WSA Next is provided on an **"AS IS"** basis, without warranties of any kind, to the maximum extent permitted by applicable law. The maintainers are not responsible for damage, data loss, system failure, service interruption, or other consequences resulting from use of the software.
 
 ## 16. Limitation of Liability
 
@@ -76,10 +76,10 @@ To the maximum extent permitted by applicable law, the project maintainers shall
 
 ## 17. Acceptance
 
-By using, building, modifying, contributing to, or distributing WSA Installer, you agree to comply with the terms applicable to the relevant version. If you do not agree with these terms, do not use or distribute the project under this license.
+By using, building, modifying, contributing to, or distributing WSA Next, you agree to comply with the terms applicable to the relevant version. If you do not agree with these terms, do not use or distribute the project under this license.
 
 ---
 
 **License transition notice:** This Markdown license is being published as the proposed source-available/community-extension licensing document. The repository's existing `LICENSE` file has **not** been deleted or replaced by this operation. Third-party components retain their own licenses. Before making this the sole authoritative repository license, the maintainers should review the transition and obtain appropriate legal advice.
 
-For licensing, commercial-use, branding, redistribution, or contribution questions, contact the WSA-Installer project maintainers.
+For licensing, commercial-use, branding, redistribution, or contribution questions, contact the WSA-Next project maintainers.
