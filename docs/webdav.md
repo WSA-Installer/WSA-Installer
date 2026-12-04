@@ -1,6 +1,6 @@
 # File Sharing (WebDAV) Guide
 
-WSA Installer includes a WebDAV-based file sharing feature that mounts your WSA file system as a Windows network drive, allowing you to access Android files directly from File Explorer.
+WSA Next includes a WebDAV-based file sharing feature that mounts your WSA file system as a Windows network drive, allowing you to access Android files directly from File Explorer.
 
 ## Overview
 
@@ -15,9 +15,9 @@ File sharing uses a WebDAV server running inside WSA to serve files over HTTP. W
 
 ## How to Enable
 
-### Method 1: From WSA Installer
+### Method 1: From WSA Next
 
-1. Open WSA Installer
+1. Open WSA Next
 2. Click **Advanced** in the sidebar
 3. Select the file sharing mode (User or Root)
 4. Choose a drive letter
@@ -26,8 +26,8 @@ File sharing uses a WebDAV server running inside WSA to serve files over HTTP. W
 ### Method 2: Command Line
 
 ```cmd
-WSA Installer.exe --file-sharing
-WSA Installer.exe --file-sharing root
+WSA Next.exe --file-sharing
+WSA Next.exe --file-sharing root
 ```
 
 ## Setup Process
@@ -193,7 +193,7 @@ The WebDAV server configuration is at:
 
 To stop file sharing:
 
-1. Open WSA Installer → Advanced
+1. Open WSA Next → Advanced
 2. Toggle file sharing off
 
 Or manually:
