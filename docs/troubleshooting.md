@@ -330,9 +330,9 @@ This guide covers common issues and their solutions when using WSA Installer.
 
 If your issue isn't covered here:
 
-1. Check the [GitHub Issues](https://github.com/WSA-Installer/wsa-installer/issues) for similar problems
-2. Open a new [Bug Report](https://github.com/WSA-Installer/wsa-installer/issues/new?template=bug_report.yml)
-3. Join the [GitHub Discussions](https://github.com/WSA-Installer/wsa-installer/discussions)
+1. Check the [GitHub Issues](https://github.com/WSA-Next/wsa-next/issues) for similar problems
+2. Open a new [Bug Report](https://github.com/WSA-Next/wsa-next/issues/new?template=bug_report.yml)
+3. Join the [GitHub Discussions](https://github.com/WSA-Next/wsa-next/discussions)
 4. Watch video tutorials on [YouTube](https://www.youtube.com/@AT_Tech_Zone)
 
 ## Log Files
