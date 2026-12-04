@@ -15,8 +15,8 @@ If you need help with WSA Installer, here are the available support channels:
 
 | Channel | Link | Best For |
 |:--------|:-----|:---------|
-| GitHub Issues | [Report a Bug](https://github.com/WSA-Installer/wsa-installer/issues/new?template=bug_report.yml) | Bug reports and issues |
-| GitHub Discussions | [Ask a Question](https://github.com/WSA-Installer/wsa-installer/discussions) | Questions and general help |
+| GitHub Issues | [Report a Bug](https://github.com/WSA-Next/wsa-next/issues/new?template=bug_report.yml) | Bug reports and issues |
+| GitHub Discussions | [Ask a Question](https://github.com/WSA-Next/wsa-next/discussions) | Questions and general help |
 | YouTube | [@AT_Tech_Zone](https://www.youtube.com/@AT_Tech_Zone) | Video tutorials and guides |
 
 ### Contact
@@ -78,7 +78,7 @@ A: Yes, WSA Installer supports silent installation via `/S` flag, making it suit
 
 ## Feature Requests
 
-Have an idea for a new feature? [Open a feature request](https://github.com/WSA-Installer/wsa-installer/issues/new?template=feature_request.yml) on GitHub.
+Have an idea for a new feature? [Open a feature request](https://github.com/WSA-Next/wsa-next/issues/new?template=feature_request.yml) on GitHub.
 
 ## Contributing
 
